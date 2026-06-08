@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-jose[cryptography]
+bcrypt
+psycopg[binary]
+psycopg-pool
+celery
+redis
+langchain
+langchain-openai
+langchain-text-splitters
+pypdf
+python-multipart
+slowapi
+email-validator
+
