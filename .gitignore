@@ -1,0 +1,37 @@
+# Environment & Secrets
+.env
+logs/
+uploads/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Build / Output
+dist/
+build/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local / Temp
+*.sqlite
+*.db
+*.tmp
+*.swp
+
+# Sample / Test files
+sample.pdf
+test_empty.pdf
+
+# Interview-related
+interview-kit/
+ 
+ 
